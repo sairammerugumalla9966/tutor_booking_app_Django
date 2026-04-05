@@ -1,0 +1,16 @@
+<h2>Login Page</h2>
+
+{% if error %}
+<p style="color:red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST">
+    {% csrf_token %}
+    
+    <input type="email" name="email" placeholder="Enter Email"><br><br>
+    <input type="password" name="password" placeholder="Enter Password"><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<a href="/register/">Go to Register</a>
